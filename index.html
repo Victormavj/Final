@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Гараж 17 — автосервис и ремонт автомобилей.">
+    <title>Гараж 17 — автосервис</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header" id="home">
+        <a class="logo" href="#home">ГАРАЖ<span>17</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainMenu" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="main-menu" id="mainMenu" aria-label="Главное меню">
+            <a href="#services">Услуги</a>
+            <div class="menu-dropdown">
+                <button class="dropdown-toggle" type="button" aria-expanded="false">Автосервис <span>⌄</span></button>
+                <div class="dropdown-menu">
+                    <a href="#prices">Цены</a>
+                    <a href="#team">Мастера</a>
+                    <a href="#works">Наши работы</a>
+                </div>
+            </div>
+            <a href="#reviews">Отзывы</a>
+            <a href="#faq">Вопросы</a>
+            <button class="menu-cta" type="button" data-open-form>Записаться</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- El video y las imágenes locales se guardan juntos en la carpeta img. -->
+            <video class="hero-video" autoplay muted loop playsinline poster="img/hero.png">
+                <source src="img/video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-shade"></div>
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">АВТОСЕРВИС · ГАРАЖ 17</p>
+                    <h1>Ремонтируем.<br>Объясняем.<br>Отвечаем за работу.</h1>
+                    <p class="hero-description">Помогаем вашему автомобилю оставаться в отличной форме — от планового ТО до сложного ремонта.</p>
+                    <button class="hero-button" type="button" data-open-form>Записаться на диагностику <span>↗</span></button>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>12 лет</strong><span>работаем с автомобилями</span></div>
+                    <div><strong>4 800+</strong><span>машин обслужено</span></div>
+                    <div><strong>8</strong><span>подъёмников в сервисе</span></div>
+                    <div><strong>24 мес.</strong><span>гарантия на работы</span></div>
+                    <div><strong>4,9 / 5</strong><span>средняя оценка клиентов</span></div>
+                    <div><strong>1 день</strong><span>обычный срок диагностики</span></div>
+                </div>
+            </div>
+            <a class="scroll-hint" href="#services">Узнать больше <span>↓</span></a>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">УСЛУГИ АВТОСЕРВИСА</p>
+                <h2>Всё необходимое<br>для вашего автомобиля</h2>
+                <p class="section-lead">Сначала проверяем, потом согласуем работы и стоимость. Без неожиданных пунктов в заказе.</p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card"><img class="service-icon" src="img/car-front.svg" alt=""><h3>Техническое обслуживание</h3><p>Замена масла, фильтров и расходных материалов по регламенту.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/scan-line.svg" alt=""><h3>Диагностика</h3><p>Проверка двигателя, ходовой части и электронных систем.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/wrench.svg" alt=""><h3>Ремонт двигателя</h3><p>Находим причину неисправности и согласуем план ремонта.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/settings-2.svg" alt=""><h3>Ходовая часть</h3><p>Осмотр и ремонт подвески, тормозов и рулевого управления.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/zap.svg" alt=""><h3>Автоэлектрика</h3><p>Проверяем проводку, аккумулятор и электронные блоки.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/snowflake.svg" alt=""><h3>Кондиционер</h3><p>Диагностика, обслуживание и заправка системы.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/disc-3.svg" alt=""><h3>Шиномонтаж</h3><p>Сезонная смена шин, балансировка и ремонт колёс.</p></article>
+                <article class="service-card"><img class="service-icon" src="img/route.svg" alt=""><h3>Подготовка к поездке</h3><p>Комплексная проверка перед дальней дорогой.</p></article>
+            </div>
+        </section>
+
+        <section class="service-points" aria-labelledby="servicePointsTitle">
+            <div class="section points-inner">
+                <div class="points-title">
+                    <p class="eyebrow">СЕРВИС, КОТОРОМУ МОЖНО ДОВЕРЯТЬ</p>
+                    <h2 id="servicePointsTitle">Понятно на каждом этапе</h2>
+                </div>
+                <div class="points-grid">
+                    <article><span>01</span><h3>Согласуем до начала</h3><p>Обсуждаем работы и цену до ремонта.</p></article>
+                    <article><span>02</span><h3>Покажем детали</h3><p>Объясним, что нашли и почему это важно.</p></article>
+                    <article><span>03</span><h3>Не навязываем лишнее</h3><p>Вы сами решаете, какие работы выполнять.</p></article>
+                    <article><span>04</span><h3>Дадим гарантию</h3><p>Фиксируем выполненные работы в заказе.</p></article>
+                    <article><span>05</span><h3>Сохраним историю</h3><p>Записываем обслуживание автомобиля.</p></article>
+                    <article><span>06</span><h3>Будем на связи</h3><p>Сообщим о ходе ремонта и сроках.</p></article>
+                    <article><span>07</span><h3>Удобная запись</h3><p>Подберём подходящее время визита.</p></article>
+                    <article><span>08</span><h3>Проверим результат</h3><p>Перед выдачей осмотрим автомобиль.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="expertise-section">
+            <div class="section expertise-inner">
+                <div class="garage-photo" role="img" aria-label="Мастерская автосервиса"></div>
+                <div class="expertise-copy">
+                    <p class="eyebrow">НАШ ПОДХОД</p>
+                    <h2>Сначала разобраться.<br>Потом ремонтировать.</h2>
+                    <div class="expertise-list">
+                        <p>Проводим диагностику и объясняем результат простым языком.</p>
+                        <p>Используем подходящие запчасти и согласуем их стоимость.</p>
+                        <p>Проверяем автомобиль после ремонта, а не только заменённую деталь.</p>
+                        <p>Передаём рекомендации, чтобы неисправность не повторилась.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="prices-section" id="prices">
+            <div class="section prices-inner">
+                <div class="section-heading centered">
+                    <p class="eyebrow">ПОНЯТНЫЕ ЦЕНЫ</p>
+                    <h2>Популярные работы</h2>
+                </div>
+                <div class="price-grid">
+                    <article class="price-card"><p class="price-name">Диагностика</p><p class="price-value">от 1 500 ₽</p><ul><li>Компьютерная проверка</li><li>Осмотр основных узлов</li><li>Рекомендации мастера</li></ul><button type="button" data-open-form>Записаться</button></article>
+                    <article class="price-card featured"><p class="price-name">Техническое обслуживание</p><p class="price-value">от 4 900 ₽</p><ul><li>Замена масла и фильтра</li><li>Проверка жидкостей</li><li>Осмотр ходовой части</li></ul><button type="button" data-open-form>Записаться</button></article>
+                    <article class="price-card"><p class="price-name">Комплексная проверка</p><p class="price-value">от 3 200 ₽</p><ul><li>Двигатель и электроника</li><li>Тормозная система</li><li>Отчёт по состоянию</li></ul><button type="button" data-open-form>Записаться</button></article>
+                </div>
+                <p class="price-note">Точная стоимость зависит от автомобиля и согласуется до начала работ.</p>
+            </div>
+        </section>
+
+        <section class="numbers-section">
+            <div class="section numbers-inner">
+                <div><strong>12</strong><span>лет в ремонте автомобилей</span></div>
+                <div><strong>4 800+</strong><span>обслуженных машин</span></div>
+                <div><strong>8</strong><span>рабочих постов</span></div>
+                <div><strong>24</strong><span>месяца гарантии</span></div>
+            </div>
+        </section>
+
+        <section class="section team-section" id="team">
+            <div class="section-heading centered">
+                <p class="eyebrow">ЛЮДИ, КОТОРЫЕ РАБОТАЮТ С ВАШИМ АВТО</p>
+                <h2>Мастера Гаража 17</h2>
+            </div>
+                <div class="team-grid">
+                <article class="team-card"><img class="team-photo" src="img/mechanic-1.jpg" alt="Механик осматривает автомобиль"><h3>Александр</h3><p>Мастер-приёмщик · 9 лет опыта</p></article>
+                <article class="team-card"><img class="team-photo" src="img/mechanic-2.jpg" alt="Работа механиков в автосервисе"><h3>Илья</h3><p>Механик · двигатель и ходовая часть</p></article>
+                <article class="team-card"><img class="team-photo" src="img/mechanic-3.jpg" alt="Мастер меняет колесо автомобиля"><h3>Денис</h3><p>Автомеханик · обслуживание и ремонт</p></article>
+            </div>
+        </section>
+
+        <section class="works-section" id="works">
+            <div class="section works-inner">
+                <div class="works-heading">
+                    <div><p class="eyebrow">ИЗ ЖИЗНИ МАСТЕРСКОЙ</p><h2>Недавние работы</h2></div>
+                    <div class="slider-controls"><button class="slider-arrow" id="slidePrevious" type="button" aria-label="Предыдущие работы">←</button><button class="slider-arrow" id="slideNext" type="button" aria-label="Следующие работы">→</button></div>
+                </div>
+                <div class="slider-window"><div class="slider-track" id="sliderTrack">
+                    <figure class="work-card"><img src="img/hero.jpg" alt="Автомобиль в ремонтном боксе"><figcaption>Плановое обслуживание <span>01 / 04</span></figcaption></figure>
+                    <figure class="work-card"><img src="img/garage.jpg" alt="Рабочие места автосервиса"><figcaption>Работы в мастерской <span>02 / 04</span></figcaption></figure>
+                    <figure class="work-card"><img src="img/mechanic-1.jpg" alt="Механик осматривает двигатель"><figcaption>Осмотр автомобиля <span>03 / 04</span></figcaption></figure>
+                    <figure class="work-card"><img src="img/tire-service.jpg" alt="Мастер обслуживает колесо"><figcaption>Шиномонтаж <span>04 / 04</span></figcaption></figure>
+                </div></div>
+            </div>
+        </section>
+
+        <section class="reviews-section" id="reviews">
+            <div class="section reviews-inner">
+                <div class="section-heading centered"><p class="eyebrow">СЛОВА НАШИХ КЛИЕНТОВ</p><h2>Отзывы</h2></div>
+                <div class="review-slider" id="reviewSlider">
+                    <article class="review-card is-active"><div class="review-mark">“</div><p>Приехал на диагностику перед поездкой. Мастер всё показал, объяснил и согласовал цену заранее. Машину подготовили за день.</p><strong>Михаил К.</strong><span>Техническое обслуживание</span></article>
+                    <article class="review-card"><div class="review-mark">“</div><p>Понравилось, что не стали менять детали наугад. Нашли причину, позвонили и только после согласования начали ремонт.</p><strong>Ольга С.</strong><span>Диагностика автомобиля</span></article>
+                    <article class="review-card"><div class="review-mark">“</div><p>Записался онлайн, приняли вовремя. После ремонта прислали список работ и дали гарантию. Буду обращаться ещё.</p><strong>Андрей П.</strong><span>Ремонт ходовой части</span></article>
+                </div>
+                <div class="review-controls"><button id="reviewPrevious" type="button" aria-label="Предыдущий отзыв">←</button><span id="reviewStatus">01 / 03</span><button id="reviewNext" type="button" aria-label="Следующий отзыв">→</button></div>
+            </div>
+        </section>
+
+        <section class="brands-section">
+                <div class="section brands-inner"><div class="section-heading centered"><p class="eyebrow">МАРКИ, КОТОРЫЕ МЫ ОБСЛУЖИВАЕМ</p><h2>Работаем с разными автомобилями</h2></div><div class="brand-list"><span>TOYOTA</span><span>VOLKSWAGEN</span><span>HYUNDAI</span><span>KIA</span><span>SKODA</span><span>NISSAN</span></div></div>
+        </section>
+
+        <section class="faq-section" id="faq">
+            <div class="section faq-inner"><div class="section-heading centered"><p class="eyebrow">ОТВЕТЫ НА ЧАСТЫЕ ВОПРОСЫ</p><h2>Вопросы и ответы</h2></div>
+                <div class="faq-list">
+                    <article class="faq-item"><button type="button" aria-expanded="false">Нужно ли записываться заранее?<span>+</span></button><div class="faq-answer"><p>Да, запись помогает выбрать удобное время и подготовить рабочее место. Можно оставить заявку через форму внизу страницы.</p></div></article>
+                    <article class="faq-item"><button type="button" aria-expanded="false">Сколько стоит диагностика?<span>+</span></button><div class="faq-answer"><p>Стоимость начинается от 1 500 рублей. Перед дополнительными проверками мастер согласует цену с вами.</p></div></article>
+                    <article class="faq-item"><button type="button" aria-expanded="false">Можно ли присутствовать при ремонте?<span>+</span></button><div class="faq-answer"><p>Мастер расскажет о найденной неисправности и при необходимости покажет детали после осмотра.</p></div></article>
+                    <article class="faq-item"><button type="button" aria-expanded="false">Даёте ли вы гарантию на работы?<span>+</span></button><div class="faq-answer"><p>Да. Срок и условия гарантии указываются в заказ-наряде и зависят от вида работ и деталей.</p></div></article>
+                    <article class="faq-item"><button type="button" aria-expanded="false">Как узнать, что ремонт завершён?<span>+</span></button><div class="faq-answer"><p>Мы свяжемся с вами по телефону, указанному при записи, и согласуем время выдачи автомобиля.</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contacts">
+            <div class="contact-copy">
+                <p class="eyebrow">ОСТАЛИСЬ ВОПРОСЫ?</p>
+                <h2>Запишитесь<br>в Гараж 17</h2>
+                <p>Опишите задачу — мы свяжемся с вами, уточним детали и подберём время.</p>
+                <a href="tel:+70000000000">☎ &nbsp;+7 (000) 000-00-00</a>
+                <a href="mailto:victormavj@yandex.ru">✉ &nbsp;victormavj@yandex.ru</a>
+                <button class="contact-toggle" type="button" data-open-form>Перейти к форме заявки ↓</button>
+            </div>
+            <form class="contact-form is-open" id="contactForm" aria-hidden="false">
+                <button class="form-close" id="closeFormButton" type="button">Свернуть форму ×</button>
+                <label for="fullName">Ваше имя</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Как к вам обращаться?" required>
+                <div class="contact-form-row">
+                    <div><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+                    <div><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.ru" required></div>
+                </div>
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" rows="3" placeholder="Марка автомобиля и что нужно сделать" required></textarea>
+                <label class="consent" for="consent"><input id="consent" name="consent" type="checkbox" required><span>Согласен на обработку персональных данных</span></label>
+                <button class="form-submit" id="submitButton" type="submit">Связаться с нами <span>↗</span></button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer"><a class="logo" href="#home">ГАРАЖ<span>17</span></a><p>Автосервис · Работаем ежедневно с 09:00 до 21:00</p><a href="#home">Наверх ↑</a></footer>
+</body>
+</html>
